@@ -1,0 +1,1 @@
+This page explain the design of astrocyte in Loihi.
