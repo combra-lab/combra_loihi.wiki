@@ -1,0 +1,1 @@
+This page explain the general concept of neural astrocytic network.
