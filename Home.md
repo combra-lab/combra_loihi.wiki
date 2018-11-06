@@ -1,5 +1,7 @@
 Welcome to the **combra_loihi** wiki! **combra_loihi** is a neuromorphic computing library developed specifically for Intel's neuromorphic hardware Loihi. The library is developed by Computational Brain Lab (ComBra) at Rutgers University.
 
+### Version 0.1 (11/2018)
+
 ### Prerequisites:
 * python 3.5.2
 * NxSDK 0.7
@@ -23,8 +25,8 @@ astro = combra.Astrocyte(net, other parameters)
 This **Astrocyte** object can be connected to any Spiking Neural Network defined on Loihi. Here, we only need to define the input compartments connect to astro and the output compartments astro connects to.
 
 ```python
-astro.connectInputNeurons(presynaptic_compartments, number, connectionMask, weight)
-astro.connectOutputNeurons(postsynaptic_compartments, number, connectionMask, weight)
+astro.connectInputNeurons(presyn_compartments, number, connectionMask, weight)
+astro.connectOutputNeurons(postsyn_compartments, number, connectionMask, weight)
 ```
 
 Our library also supports predefined Neural Astrocytic Networks (NAN). We can create an simple feedforward NAN by given the NxNet and other parameters. [More information about NAN module in **combra_loihi** library can be found here.](https://github.com/michaelgzt/combra_loihi/wiki/Neural-Astrocytic-Network)
@@ -39,8 +41,6 @@ After the network is created, run the network on Loihi by given a simulation tim
 net.run(simulation time)
 net.disconnect()
 ```
+Our library supports many plotting functions helps to show and interpret the Spiking Neural Network on Loihi. [More information about these plot helpers can be found here.](https://github.com/michaelgzt/combra_loihi/wiki/Plot-Helper)
 
-
-4. Support helpful plot functions
-
-5. Examples using the api
+We also gives more detailed examples on how to use **combra_loihi**. [More information about these examples can be found here.](https://github.com/michaelgzt/combra_loihi/wiki/Examples)
