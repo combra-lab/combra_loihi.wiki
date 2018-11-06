@@ -1,6 +1,6 @@
 * [Home](https://github.com/michaelgzt/combra_loihi/wiki)
 * [Astrocyte](https://github.com/michaelgzt/combra_loihi/wiki/Astrocyte)
-    * [ AstrocyteBase and Astrocyte](https://github.com/michaelgzt/combra_loihi/wiki/AstrocytePrototypeBase-and-Astrocyte)
+    * [ AstrocyteBase and Astrocyte](https://github.com/michaelgzt/combra_loihi/wiki/AstrocyteBase-and-Astrocyte)
 * [Neural Astrocytic Network](https://github.com/michaelgzt/combra_loihi/wiki/Neural-Astrocytic-Network)
     * [Feedforward NAN](https://github.com/michaelgzt/combra_loihi/wiki/Feedforward-NAN)
 * [Plot Helper](https://github.com/michaelgzt/combra_loihi/wiki/Plot-Helper)
