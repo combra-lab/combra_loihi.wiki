@@ -1,4 +1,4 @@
-Welcome to the **combra_loihi** wiki! **combra_loihi** is a neuromorphic computing library developed specifically for Intel's neuromorphic hardware Loihi. The library is developed by Computational Brain Lab (ComBra) at Rutgers University.
+Welcome to the **combra_loihi** wiki! **combra_loihi** is a neuromorphic computing library for **Astrocytic Computation** developed specifically for Intel's neuromorphic hardware Loihi. The library is developed by Computational Brain Lab (ComBra) at Rutgers University.
 
 ### Version 0.1 (11/2018)
 
