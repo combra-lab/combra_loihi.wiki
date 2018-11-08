@@ -2,7 +2,13 @@ Computational roles of astrocytes in our brain have been neglected for a long ti
 
 (Figure for tripartite synapse)
 
-Our **Computational Astrocyte** in Loihi simulates the behavior and function of **tripartite synapse**, a concept of neuron-astrocyte interaction. Astrocyte in tripartite synapse modulate synaptic activity by receiving neuron transmitters from presynaptic neuron and releasing gliotransmitters to postsynaptic neuron. Inside the tripartite synapse, presynaptic neuron releases transmitters to astrocyte receptors causes the raise of astrocytic intracellular IP3 concentration. A Ca2+ wave is then generated inside astrocyte when IP3 concentration reaches a threshold. This Ca2+ wave activates the release of gliotransmitters in turn generates a SIC current input to postsynaptic neuron. By controlling multiple tripartite synapses in a much slower activation rate than neuronal activities, astrocyte provides a spatial and temporal al-ternate neuromodulatory system in addition to the well-studied neural network.
+Our **Computational Astrocyte** in Loihi simulates the behavior and function of **tripartite synapse**, a concept of neuron-astrocyte interaction. Astrocyte in tripartite synapse modulate synaptic activity by receiving neuron transmitters from presynaptic neuron and releasing gliotransmitters to postsynaptic neuron. Biological interactions between neurons and astrocyte is shown below.
+
+1. Presynaptic neuron releases transmitters to astrocyte receptors causes the raise of astrocytic intracellular IP3 concentration.
+
+2. A Ca2+ wave is then generated inside astrocyte when IP3 concentration reaches a threshold.
+
+3. This Ca2+ wave activates the release of gliotransmitters in turn generates a SIC current input to postsynaptic neuron.
 
 (Figure for astrocyte in Loihi)
 
