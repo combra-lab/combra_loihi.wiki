@@ -5,3 +5,4 @@
     * [Feedforward NAN](https://github.com/michaelgzt/combra_loihi/wiki/Feedforward-NAN)
 * [Plot Helper](https://github.com/michaelgzt/combra_loihi/wiki/Plot-Helper)
 * [Examples](https://github.com/michaelgzt/combra_loihi/wiki/Examples)
+    * [Example 1](https://github.com/michaelgzt/combra_loihi/wiki/Example-1)
