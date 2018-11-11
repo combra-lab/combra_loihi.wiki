@@ -83,13 +83,18 @@ conn = pre_synaptic_neurons.connect(post_neurons,
 ## Create an Astrocyte
 Here we create an Astrocyte instance with a voltage threshold of 2500 for the IP3 Integrator unit given there is only 1 pre-synaptic neuron and we are simulating just 6 seconds.
 
-**Note:** We also increase the weight of the connection from the pre-synaptic neuron to the Astrocyte (default=10) to 100.
+```py
+# Create Astrocyte and establish connections
+astrocyte = combra.Astrocyte(net, ip3VThMant=2500)
+```
+
+Next, we specify the input and output for the Astrocyte so we know which neurons the spikes should be coming from and which neurons the Astrocyte should trigger spikes in.
+
+We set the weight of the connection from the pre-synaptic neuron to the Astrocyte (default=10) to 100.
 
 The weight of the connection from the Astrocyte to the post-synaptic neuron is set to 5 to influence the amount of control the Astrocyte has on triggering spikes in the post-synaptic neuron.
 
 ```py
-# Create Astrocyte and establish connections
-astrocyte = combra.Astrocyte(net, ip3VThMant=2500)
 astrocyte.connectInputNeurons(pre_synaptic_neurons, pre_neuron_cnt, weight=100)
 astrocyte.connectOutputNeurons(post_neurons, post_neuron_cnt, weight=5)
 ```
@@ -157,6 +162,14 @@ plt.tight_layout()
 fileName = "example1_output.svg"
 print("No display available, saving to file " + fileName + ".")
 fig.savefig(fileName)
+```
+## Plotting the firing rate for the post-synaptic neuron
+We have a utility function for plotting the firing rate of a neuron. The function requires:
+- name for the plot
+- directory to store the output file in
+- Numpy ndarray containing the spike data from a probe
+- output format for the image
 
+```py
 combra.FiringRatePlot('Example 1: Post-Synaptic Neuron Firing Rate', './', probes['post_spikes'].data, 'svg')
 ```
