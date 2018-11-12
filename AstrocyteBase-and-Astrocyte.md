@@ -143,17 +143,17 @@ Connect pre-synaptic neurons (`inputs`) to the Astrocyte's *spike receiver* comp
 Connect the Astrocyte's *spike generator* compartment to the post-synaptic neuron compartments (provided as `outputs`). Expects `num` to be equal to the number of neuron compartments provided as `outputs`.
 
 **Parameters:**
-- `outputs`
+- `outputs`  
     Post-synaptic neuron compartments to connect from the Astrocyte's spike generator
-- `num`
+- `num`  
     The number of neuron compartments to connect to
-- `connectionMask`
+- `connectionMask`  
     A connection mask (Numpy ndarray) with shape `(num, 1)` with values `0` or `1` to control whether some compartments from `outputs` are actually connected.
 
     If the default integer value `1` or any other integer is provided then a full connection mask is generated and used internally to connect the *spike generator* compartment to all of the post-synaptic neuron compartments (`outputs`) provided.
 
     *(Default=1)*
-- `weight`
+- `weight`  
     Weight(s) of the connection(s) from the *spike generator* compartment to each of the compartments in `outputs`. This can be used to influence the amount of control the Astrocyte may have on trigger spikes within each of the post-synaptic neuron compartments.  
 
     If an integer is provided, all connections will have the integer `weight` as their weight respectively.  
@@ -167,7 +167,7 @@ Connect the Astrocyte's *spike generator* compartment to the post-synaptic neuro
 Retrieve a probe for a property of a particular compartment within the Astrocyte. You can provide a list of enum values to retrieve multiple probes.
 
 **Parameters:**
-- `probeConditions`
+- `probeConditions`  
     Either one value or a list of values indicating which property and which compartment to probe within the Astrocyte.
 
     All possible enum values are located under `combra.ASTRO_SPIKE_RECEIVER_PROBE`, `combra.ASTRO_IP3_INTEGRATOR_PROBE`, `combra.ASTRO_SIC_GENERATOR_PROBE`, `combra.ASTRO_SPIKE_GENERATOR_PROBE` with each compartment's properties as values within that probe class respectively.
