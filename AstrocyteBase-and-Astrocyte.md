@@ -13,6 +13,8 @@ Within the Astrocyte class, there are 4 compartments created and the connections
 # API
 
 ## Astrocyte
+- [Properties](#Properties)
+- [Functions](#Functions)
 
 ### Properties
 
