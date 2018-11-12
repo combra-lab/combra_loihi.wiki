@@ -14,7 +14,7 @@ Within the Astrocyte class, there are 4 compartments created and the connections
 
 ## Astrocyte
 
-### Constructor Properties
+### Properties
 
 #### `net: nx.NxNet`
 
