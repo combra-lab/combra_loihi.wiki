@@ -54,13 +54,13 @@ Post-synaptic neurons voltage threshold. The actual threshold for `compartmentVo
 
 `compartmentCurrentDecay` for post-synaptic neuron compartments.
 
-*(Default=int(1/10*2**12))*
+*(Default=409)*
 
 #### `post_vdecay`
 
 `compartmentVoltageDecay` for post-synaptic neuron compartments.
 
-*(Default=int(1/4*2**12))*
+*(Default=1024)*
 
 #### `sim_time`
 
