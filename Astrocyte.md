@@ -1,3 +1,32 @@
+**combra_loihi** supports an astrocyte module simulating the functions of tripartite synapses. We can easily convert an Spiking Neural Network into a Spiking Neural-Astrocytic Network by using this module.
+
+```python
+import combra_loihi.api as combra
+import nxsdk.api.n2a as nx
+
+net = nx.NxNet()
+
+# Define Spiking Neural Network on Loihi
+...
+
+# Add Astrocyte module onto the network
+astro = combra.Astrocyte(net, other parameters)
+astro.connectInputNeurons(presyn_compartments, number, connectionMask, weight)
+astro.connectOutputNeurons(postsyn_compartments, number, connectionMask, weight)
+astro.probe([combra.ASTRO_SPIKE_RECEIVER_PROBE.COMPARTMENT_VOLTAGE,
+             combra.ASTRO_IP3_INTEGRATOR_PROBE.COMPARTMENT_VOLTAGE,
+             combra.ASTRO_SIC_GENERATOR_PROBE.COMPARTMENT_VOLTAGE,
+             combra.ASTRO_SPIKE_GENERATOR_PROBE.SPIKE,
+             combra.ASTRO_IP3_INTEGRATOR_PROBE.SPIKE])
+
+# Run network
+net.run(simulation time)
+net.disconnect()
+```
+**[More information about Astrocyte module api and parameters can be found here.](https://github.com/michaelgzt/combra_loihi/wiki/AstrocyteBase-and-Astrocyte)**
+
+# Astrocyte and Tripartite Synapse
+
 Computational roles of astrocytes in our brain have been neglected for a long time. As electrically silent non-neuronal cells, astrocytes were once thought only serving supporting roles for neural networks. Recent techniques help to observe the active signaling between astrocytes and neurons and show astrocytes play a key computational role in brain function.
 
 (Figure for tripartite synapse)
@@ -11,6 +40,8 @@ Our **Computational Astrocyte** in Loihi simulates the behavior and function of 
 3. This Ca2+ wave activates the release of gliotransmitters in turn generates a SIC current input to postsynaptic neuron.
 
 (Figure for astrocyte in Loihi)
+
+# Astrocyte module in Loihi
 
 Our astrocyte module in Loihi uses 4 compartments. It can be used on a spiking neural network without any additional requirement or modification on the network. The setup and function of each compartment are listed below.
 
