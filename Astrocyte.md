@@ -27,6 +27,8 @@ net.disconnect()
 
 # Astrocyte and Tripartite Synapse
 
+![Tripartite Synapse Dynamics](https://github.com/michaelgzt/combra_loihi/blob/v0.1/figures/GHWIKIF1.png)
+
 Computational roles of astrocytes in our brain have been neglected for a long time. As electrically silent non-neuronal cells, astrocytes were once thought only serving supporting roles for neural networks. Recent techniques help to observe the active signaling between astrocytes and neurons and show astrocytes play a key computational role in brain function.
 
 (Figure for tripartite synapse)
@@ -42,6 +44,8 @@ Our **Computational Astrocyte** in Loihi simulates the behavior and function of 
 (Figure for astrocyte in Loihi)
 
 # Astrocyte module in Loihi
+
+![Astrocyte module in Loihi](https://github.com/michaelgzt/combra_loihi/blob/v0.1/figures/GHWIKIF2.png)
 
 Our astrocyte module in Loihi uses 4 compartments. It can be used on a spiking neural network without any additional requirement or modification on the network. The setup and function of each compartment are listed below.
 
