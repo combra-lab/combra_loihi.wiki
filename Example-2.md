@@ -164,3 +164,13 @@ fig.savefig(fileName)
 
 combra.FiringRatePlot('Example 2: Post-Synaptic Neuron Firing Rate', './', probes['post_spikes'].data, 'svg')
 ```
+
+## Results of example 2
+
+### Dynamics of compartments in NAN
+
+![example 2](https://github.com/michaelgzt/combra_loihi/blob/v0.1/figures/example2_output.svg)
+
+### Postsynaptic neuron firing rate
+
+![example 2 post fr](https://github.com/michaelgzt/combra_loihi/blob/v0.1/figures/Example%202:%20Post-Synaptic%20Neuron%20Firing%20Rate.svg)
