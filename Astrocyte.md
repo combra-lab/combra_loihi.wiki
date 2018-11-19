@@ -13,11 +13,11 @@ net = nx.NxNet()
 astro = combra.Astrocyte(net, other parameters)
 astro.connectInputNeurons(presyn_compartments, number, connectionMask, weight)
 astro.connectOutputNeurons(postsyn_compartments, number, connectionMask, weight)
-astro.probe([combra.ASTRO_SPIKE_RECEIVER_PROBE.COMPARTMENT_VOLTAGE,
-             combra.ASTRO_IP3_INTEGRATOR_PROBE.COMPARTMENT_VOLTAGE,
-             combra.ASTRO_SIC_GENERATOR_PROBE.COMPARTMENT_VOLTAGE,
-             combra.ASTRO_SPIKE_GENERATOR_PROBE.SPIKE,
-             combra.ASTRO_IP3_INTEGRATOR_PROBE.SPIKE])
+probe_list = astro.probe([combra.ASTRO_SPIKE_RECEIVER_PROBE.COMPARTMENT_VOLTAGE,
+                          combra.ASTRO_IP3_INTEGRATOR_PROBE.COMPARTMENT_VOLTAGE,
+                          combra.ASTRO_SIC_GENERATOR_PROBE.COMPARTMENT_VOLTAGE,
+                          combra.ASTRO_SPIKE_GENERATOR_PROBE.SPIKE,
+                          combra.ASTRO_IP3_INTEGRATOR_PROBE.SPIKE])
 
 # Run network
 net.run(simulation time)
