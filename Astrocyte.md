@@ -29,28 +29,26 @@ net.disconnect()
 
 ![Tripartite Synapse Dynamics](https://github.com/michaelgzt/combra_loihi/blob/v0.1/figures/GHWIKIF1.png)
 
-Computational roles of astrocytes in our brain have been neglected for a long time. As electrically silent non-neuronal cells, astrocytes were once thought only serving supporting roles for neural networks. Recent techniques help to observe the active signaling between astrocytes and neurons and show astrocytes play a key computational role in brain function.
+Tripartite synapse is a key element of information processing in astrocytic neuromodulation. Astrocytes in tripartite synapses modulate synaptic activity by sensing neurotransmitters' spillover from the presynaptic neuron and translating it to gliotransmitter release.
 
-(Figure for tripartite synapse)
+1. Presynaptic neurotransmitters affect astrocytic receptors and cause the production of an intracellular astrocytic second messenger molecule, Inositol Triphosphate (**IP<sub>3</sub>**).
 
-Our **Computational Astrocyte** in Loihi simulates the behavior and function of **tripartite synapse**, a concept of neuron-astrocyte interaction. Astrocyte in tripartite synapse modulate synaptic activity by receiving neuron transmitters from presynaptic neuron and releasing gliotransmitters to postsynaptic neuron. Biological interactions between neurons and astrocyte is shown below.
+2. **IP<sub>3</sub>** concentration reaches a threshold and generates an intracellular **Ca<sup>2+</sup> wave**.
 
-1. Presynaptic neuron releases transmitters to astrocyte receptors causes the raise of astrocytic intracellular IP3 concentration.
+3. **Ca<sup>2+</sup> wave** triggers the release of gliotransmitters, which in turn induce a Slow Inward Current (**I<sub>SIC</sub>**) affecting the postsynaptic neuron.
 
-2. A Ca2+ wave is then generated inside astrocyte when IP3 concentration reaches a threshold.
-
-3. This Ca2+ wave activates the release of gliotransmitters in turn generates a SIC current input to postsynaptic neuron.
-
-(Figure for astrocyte in Loihi)
+By controlling multiple tripartite synapses, astrocytes provide a spatially and temporally alternative neuromodulatory system supplementing the well-studied neural network.
 
 # Astrocyte module in Loihi
 
 ![Astrocyte module in Loihi](https://github.com/michaelgzt/combra_loihi/blob/v0.1/figures/GHWIKIF2.png)
 
-Our astrocyte module in Loihi uses 4 compartments. It can be used on a spiking neural network without any additional requirement or modification on the network. The setup and function of each compartment are listed below.
+Our astrocyte module in Loihi simulates the behavior and function of tripartite synapses. This astrocyte module uses 4 Loihi compartments with two major components – **(1)** input integration, which simulates astrocytic receptors and IP3 production, and **(2)** output generation, which simulates ISIC projecting to postsynaptic neurons.
 
-1. **Input Spike Receiver (SR)** simulates the receptors on astrocyte guarding the integration of IP3.
+1. **Input Spike Receiver (SR)** integrates synaptic activity into **IP3 integrator (IP3)**.
 
-2. **IP3 integrator (IP3)** activates itself in a much slower activation rate than regular neurons, in timescales ranging from hundreds of milliseconds to seconds. Whenever **IP3** spikes, output generation will be triggered to generate SIC bursting spikes to postsynaptic neurons.
+2. **IP3** compartment spikes when its voltage threshold is reached.
 
-3. Non-spiking **SIC generator (SIC)**  and **Burst Spike Generator (SG)** form a dendritic tree with **SIC** feeds voltage directly into **SG**. **SIC** produces a voltage signal similar to the observed biological SIC current. **SG** transforms the voltage signal into bursting spikes and send to postsynaptic neurons as a discrete form of SIC current.
+3. Whenever **IP3** spikes, **SIC generator (SIC)**  produces a voltage signal similar to the observed biological I<sub>SIC</sub>.
+
+4. **Burst Spike Generator (SG)** receive **SIC** voltage from dendritic tree, transforms the voltage signal into bursting spikes and sends them to postsynaptic neurons.
