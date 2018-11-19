@@ -24,13 +24,6 @@ net = nx.NxNet()
 astro = combra.Astrocyte(net, other parameters)
 ```
 
-The **Astrocyte** object can be added to a Spiking Neural Network defined on Loihi without any requirement or modification on the network. We only need to define the input compartments connect to astrocyte and the output compartments astrocyte connects to.
-
-```python
-astro.connectInputNeurons(presyn_compartments, number, connectionMask, weight)
-astro.connectOutputNeurons(postsyn_compartments, number, connectionMask, weight)
-```
-
 Our library also supports predefined Neural Astrocytic Networks (NAN). We can create an simple feedforward NAN by giving the NxNet and other parameters. [More information about NAN module in **combra_loihi** library can be found here.](https://github.com/michaelgzt/combra_loihi/wiki/Neural-Astrocytic-Network)
 
 ```python
