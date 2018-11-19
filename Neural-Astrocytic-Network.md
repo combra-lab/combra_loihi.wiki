@@ -23,6 +23,6 @@ net.disconnect()
 
 [A more detail example on using Feedforward NAN module can be find here.](https://github.com/michaelgzt/combra_loihi/blob/v0.1/examples/example4.py)
 
-### This figure shows the architecture of the Feedforward NAN with astrocyte-induced synchronous activity.
+### The architecture of the Feedforward NAN with astrocyte-induced synchronous activity.
 
 ![feedforward nan](https://github.com/michaelgzt/combra_loihi/blob/v0.1/figures/NICE19%20Figure%202.png)
