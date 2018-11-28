@@ -1,8 +1,8 @@
 # Description
 
-The `AstrocyteBase` class is used to set the properties for the Astrocyte class and translate between internal and external representation of the properties.
+The `AstrocyteBase` class sets the properties for the Astrocyte class and translates between used-defined and internal class properties.
 
-The `Astrocyte` class contains the functions for creating instances of an Astrocyte on Intel Loihi and incorporating it into overall Spiking Neural Network.
+The `Astrocyte` class contains the functions for creating instances of an Astrocyte on Loihi and incorporating it into an SNN.
 
 Within the Astrocyte class, there are 4 compartments created and the connections between them.
 - Spike Receiver
