@@ -43,12 +43,12 @@ By controlling multiple tripartite synapses and integrating the neuronal informa
 
 ![Astrocyte module in Loihi](https://github.com/michaelgzt/combra_loihi/blob/v0.1/figures/GHWIKIF2.png)
 
-The astrocyte module in Loihi simulates the main information pathways taking place in a tripartite synapse. The module uses 4 Loihi compartments with two major components – **(1)** input integration, which emulates astrocytic receptors and IP3 production, and **(2)** output generation, which emulates the SIC inject into postsynaptic neurons. 
+The astrocyte module in Loihi simulates the main information pathways taking place in a tripartite synapse. The module has  two major components (see above Figure) – **(1)** input integration, which emulates astrocytic receptors and IP3 production, and **(2)** output generation, which emulates the SIC inject into postsynaptic neurons. These components are built in Loihi as four compartments:
 
-1. **Input Spike Receiver (SR)** integrates synaptic activity into **IP3 integrator (IP3)**.
+1. **The Input Spike Receiver (SR)** compartment: It integrates synaptic activity into the **IP3 integrator (IP3)**.
 
-2. **IP3** compartment spikes when its voltage threshold is reached.
+2. **The IP3 integrator** compartment: It spikes when its voltage exceeds a pre-defined threshold (configurable by the user).
 
-3. Whenever **IP3** spikes, **SIC generator (SIC)**  produces a voltage signal similar to the observed biological I<sub>SIC</sub>.
+3. **The SIC generator (SIC)** compartment: It produces a voltage signal similar to the observed biological I<sub>SIC</sub>, when **IP3** reaches a pre-defined threshold (configurable by the user).
 
-4. **Burst Spike Generator (SG)** receive **SIC** voltage from dendritic tree, transforms the voltage signal into bursting spikes and sends them to postsynaptic neurons.
+4. **The Burst Spike Generator (SG)** compartment: It sends bursting spikes to postsynaptic neurons.
