@@ -1,12 +1,12 @@
 # Description
 
-Multiple plotting related functions for better show results from networks in Loihi
+Functions to represent the Loihi activity (e.g., firing rates, voltages in multiple compartments)
 
 # API
 
 ## SavePlot
 
-Save a plot in different filetype.
+Save a plot in a different filetype.
 
 ### Parameters:
 
