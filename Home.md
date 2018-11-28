@@ -39,4 +39,4 @@ net.disconnect()
 
 The library supports a number of plotting functions that can be used to represent the SNN activity on Loihi. [More information about the plotting functions can be found here.](https://github.com/combra-lab/combra_loihi/wiki/Plot-Helper)
 
-For detailed examples on how to use **combra_loihi** [see here.](https://github.com/combra-lab/combra_loihi/wiki/Examples)
+For detailed examples on how to use **combra_loihi** [see here.](https://github.com/combra-lab/combra_loihi/wiki/Demos)
