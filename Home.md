@@ -8,7 +8,7 @@ Welcome to the **combra_loihi** wiki!
 * python 3.5.2
 * NxSDK 0.7
 
-Download **combra_loihi** from GitHub and unzip the folder in any directory. Following is an example to import our library api in python.
+Download **combra_loihi** from GitHub and unzip the folder in any directory. To import the library api in python, do the following:
 
 ```python
 import sys
