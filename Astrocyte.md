@@ -1,4 +1,4 @@
-**combra_loihi** supports an astrocyte module simulating the functions of tripartite synapses. We can easily convert an Spiking Neural Network into a Spiking Neural-Astrocytic Network by using this module.
+**combra_loihi** supports an astrocytic module that connects with neurons by creating tripartite synapses with pre- and post-synaptic neurons. The introduction of an astrocytic module converts an Spiking Neural Network into a Spiking Neural-Astrocytic Network (SNAN.)
 
 ```python
 import combra_loihi.api as combra
@@ -29,21 +29,21 @@ net.disconnect()
 
 ![Tripartite Synapse Dynamics](https://github.com/michaelgzt/combra_loihi/blob/v0.1/figures/GHWIKIF1.png)
 
-Tripartite synapse is a key element of information processing in astrocytic neuromodulation. Astrocytes in tripartite synapses modulate synaptic activity by sensing neurotransmitters' spillover from the presynaptic neuron and translating it to gliotransmitter release.
+The tripartite synapse is the key element for information processing in the brain, enabiling astrocytic neuromodulation. Astrocytes modulate the synaptic activity by sensing the neurotransmitters' spillover from the presynaptic neuron and translating it to internal (Calcium) signals that, when reaching a threshold from below, cause a gliotransmitter release into the post-synaptic neuron. Specifically:
 
-1. Presynaptic neurotransmitters affect astrocytic receptors and cause the production of an intracellular astrocytic second messenger molecule, Inositol Triphosphate (**IP<sub>3</sub>**).
+1. Neurotransmitters released by pre-synaptic neurons are bounded into astrocytic receptors and cause the production of an intracellular astrocytic messenger molecule, Inositol Triphosphate (**IP<sub>3</sub>**).
 
-2. **IP<sub>3</sub>** concentration reaches a threshold and generates an intracellular **Ca<sup>2+</sup> wave**.
+2. When **IP<sub>3</sub>** concentration reaches a threshold, it generates an intracellular **Ca<sup>2+</sup> wave**.
 
-3. **Ca<sup>2+</sup> wave** triggers the release of gliotransmitters, which in turn induce a Slow Inward Current (**I<sub>SIC</sub>**) affecting the postsynaptic neuron.
+3. **Ca<sup>2+</sup> wave** triggers the release of gliotransmitters, which in turn induce a Slow Inward Current (**I<sub>SIC</sub>**) that is injected into the postsynaptic neuron.
 
-By controlling multiple tripartite synapses, astrocytes provide a spatially and temporally alternative neuromodulatory system supplementing the well-studied neural network.
+By controlling multiple tripartite synapses and integrating the neuronal information in both larger spatial and temporal domains (compared to neurons), astrocytes provide a long-neglected neuromodulatory system that has never been introduced into neuromorphic systems. 
 
 # Astrocyte module in Loihi
 
 ![Astrocyte module in Loihi](https://github.com/michaelgzt/combra_loihi/blob/v0.1/figures/GHWIKIF2.png)
 
-Our astrocyte module in Loihi simulates the behavior and function of tripartite synapses. This astrocyte module uses 4 Loihi compartments with two major components – **(1)** input integration, which simulates astrocytic receptors and IP3 production, and **(2)** output generation, which simulates ISIC projecting to postsynaptic neurons.
+The astrocyte module in Loihi simulates the main information pathways taking place in a tripartite synapse. The module uses 4 Loihi compartments with two major components – **(1)** input integration, which emulates astrocytic receptors and IP3 production, and **(2)** output generation, which emulates the SIC inject into postsynaptic neurons. 
 
 1. **Input Spike Receiver (SR)** integrates synaptic activity into **IP3 integrator (IP3)**.
 
