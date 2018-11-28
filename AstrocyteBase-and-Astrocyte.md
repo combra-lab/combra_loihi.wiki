@@ -10,6 +10,8 @@ Within the Astrocyte class, there are 4 compartments created and the connections
 - SIC
 - Spike Generator
 
+Note that this documentation follows the Loihi compartment API.
+
 # API
 
 ## Astrocyte
