@@ -178,8 +178,8 @@ combra.FiringRatePlot('Example 1: Post-Synaptic Neuron Firing Rate', './', probe
 
 ### Dynamics of compartments in NAN
 
-![example 1](https://github.com/michaelgzt/combra_loihi/blob/v0.1/figures/example1_output.svg)
+![example 1](https://github.com/combra-lab/combra_loihi/blob/v0.1/figures/example1_output.svg)
 
 ### Postsynaptic neuron firing rate
 
-![example 1 post fr](https://github.com/michaelgzt/combra_loihi/blob/v0.1/figures/Example%201:%20Post-Synaptic%20Neuron%20Firing%20Rate.svg)
+![example 1 post fr](https://github.com/combra-lab/combra_loihi/blob/v0.1/figures/Example%201:%20Post-Synaptic%20Neuron%20Firing%20Rate.svg)
