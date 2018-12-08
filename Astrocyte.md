@@ -23,11 +23,11 @@ probe_list = astro.probe([combra.ASTRO_SPIKE_RECEIVER_PROBE.COMPARTMENT_VOLTAGE,
 net.run(simulation time)
 net.disconnect()
 ```
-**[More information about Astrocyte module api and parameters can be found here.](https://github.com/michaelgzt/combra_loihi/wiki/AstrocyteBase-and-Astrocyte)**
+**[More information about Astrocyte module api and parameters can be found here.](https://github.com/combra-lab/combra_loihi/wiki/AstrocyteBase-and-Astrocyte)**
 
 # Astrocyte and Tripartite Synapse
 
-![Tripartite Synapse Dynamics](https://github.com/michaelgzt/combra_loihi/blob/v0.1/figures/GHWIKIF1.png)
+![Tripartite Synapse Dynamics](https://github.com/combra-lab/combra_loihi/blob/v0.1/figures/GHWIKIF1.png)
 
 The tripartite synapse is the key element for information processing in the brain, enabiling astrocytic neuromodulation. Astrocytes modulate the synaptic activity by sensing the neurotransmitters' spillover from the presynaptic neuron and translating it to internal (Calcium) signals that, when reaching a threshold from below, cause a gliotransmitter release into the post-synaptic neuron. Specifically:
 
@@ -41,7 +41,7 @@ By controlling multiple tripartite synapses and integrating the neuronal informa
 
 # Astrocyte module in Loihi
 
-![Astrocyte module in Loihi](https://github.com/michaelgzt/combra_loihi/blob/v0.1/figures/GHWIKIF2.png)
+![Astrocyte module in Loihi](https://github.com/combra-lab/combra_loihi/blob/v0.1/figures/GHWIKIF2.png)
 
 The astrocyte module in Loihi simulates the main information pathways taking place in a tripartite synapse. The module has  two major components (see above Figure) – **(1)** input integration, which emulates astrocytic receptors and IP3 production, and **(2)** output generation, which emulates the SIC inject into postsynaptic neurons. These components are built in Loihi as four compartments:
 
