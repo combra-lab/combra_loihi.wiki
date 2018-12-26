@@ -26,6 +26,26 @@ The network which this Astrocyte should be defined for. Internal compartments wi
 
 i.e. the *spike receiver* compartment, *IP3 integrator*, *spike generator*, etc.
 
+#### `ip3_sensitivity`
+
+The `ip3_sensitivity` value is used to influence sensitivity of the *IP3* compartment to the spikes from the *spike receiver* compartment. The value is expected to be at least 1 and less than or equal to 100. *(Default=20)*
+
+#### `sic_amplitude`
+
+The `sic_amplitude` value is used to configure the maximum firing rate of *spike generator* compartment.  
+
+**Note:** the `sic_amplitude` parameter should be used in conjunction with the `sic_window` parameter. Otherwise, the provided parameter value will not influence the actual astrocyte instance.  
+
+**Note:** the `sic_amplitude` parameter is only used as an approximation during the instantiation of the astrocyte.
+
+#### `sic_window`
+
+The `sic_window` value is used to configure the time between the first and last of the spikes from the *spike generator* compartment during the burst-spike behavior. The provided value is assumed to be in milliseconds.
+
+**Note:** the `sic_window` parameter should be used in conjunction with the `sic_amplitude` parameter. Otherwise, the provided parameter value will not influence the actual astrocyte instance.  
+
+**Note:** the `sic_window` parameter is only used as an approximation during the instantiation of the astrocyte.
+
 #### `srVThMant`
 
 The `srVThMant` value is used to influence the threshold for the *spike receiver* compartment's spike. When the *spike receiver* compartment's `compartmentVoltage` exceeds 2^6 * `srVThMant` then the *spike receiver* will send a spike to the *IP3 integrator* compartment. *(Default=100)*
