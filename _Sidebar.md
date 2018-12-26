@@ -8,3 +8,4 @@
     * [Demo 1](https://github.com/combra-lab/combra_loihi/wiki/Demo-1)
     * [Demo 2](https://github.com/combra-lab/combra_loihi/wiki/Demo-2)
     * [Demo 3](https://github.com/combra-lab/combra_loihi/wiki/Demo-3)
+    * [Demo 4](https://github.com/combra-lab/combra_loihi/wiki/Demo-4)
