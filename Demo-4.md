@@ -156,12 +156,12 @@ print("No display available, saving to file " + fileName + ".")
 fig.savefig(fileName)
 ```
 
-## Results of example 3
+## Results of Demo 4
 
 ### Dynamics of compartments in NAN
 
 ![example 4](https://github.com/combra-lab/combra_loihi/blob/master/figures/smart_setup_output.svg)
 
-### Postsynaptic neuron firing rate
+### Astrocyte Spike Generator firing rate
 
 ![example 4 astro fr](https://github.com/combra-lab/combra_loihi/blob/master/figures/smart_setup_firing%20rate.png)
