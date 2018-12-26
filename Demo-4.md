@@ -1,4 +1,4 @@
-In this example, we create a Spiking Neural Network on Loihi with 20 pre-synaptic neurons and 20 post-synaptic neurons. We connect the first 10 of the pre-synaptic neurons to one astrocyte and the other 10 to another astrocyte. The first group of pre-synaptic neurons is connected randomly with varying weights to the first 10 post-synaptic neurons. Similarly, the second 10 pre-synaptic neurons are connected to the second post-synaptic neurons. One astrocyte will listen for activity for the first group and a second astrocyte will listen for activity in the second group.
+In this example, we create a Spiking Neural Network on Loihi with 100 pre-synaptic neurons and 1 post-synaptic neuron. One astrocyte will listen for activity and modulate the spike activity according to the setup parameters provided during instantiation.
 
 ## Import the dependencies
 
@@ -82,8 +82,8 @@ conn = pre_synaptic_neurons.connect(post_neurons,
                                     weight=weight)
 ```
 
-## Create the first Astrocyte
-Here we create an Astrocyte instance with our default parameters listening to the first 10 pre-synaptic neurons and influencing the first 10 post-synaptic neurons.
+## Create the Astrocyte
+Here we create an Astrocyte instance with our generalized parameters for the SIC window, maximum firing rate and the IP3 compartment's sensitivity to the spike receiver compartment.
 
 ```py
 astrocyte = combra.Astrocyte(net, sic_window=385, sic_amplitude=176, ip3_sensitivity=15, DEBUG=True)
